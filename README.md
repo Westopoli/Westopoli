@@ -36,7 +36,7 @@ curl -fsSL https://raw.githubusercontent.com/Westopoli/claude-manager-mode/main/
 
 ### [clarvis-mcp](https://github.com/Westopoli/clarvis-mcp) — voice interface for Claude Code sessions, over MCP
 
-MCP server that lets Claude's own voice mode read and drive tmux-hosted Claude Code sessions, replacing Jarvis's voice pipeline. OAuth sign-in over a tunnel, persistent rate limits, a tab allow-list and tmux-mode-proof input. Built test-first: 1,822 tests against a fake Claude Code TUI, mutation-checked, CI on Linux and macOS.
+MCP server that lets Claude's own voice mode read and send messages in tmux-hosted Claude Code sessions. OAuth sign-in over a tunnel, persistent rate limits, a tab allow-list and tmux-mode-proof input. Built test-first: 1,822 tests against a fake Claude Code TUI, mutation-checked, CI on Linux and macOS.
 
 `Python` · `MCP` · `TDD`
 
