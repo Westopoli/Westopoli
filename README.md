@@ -34,11 +34,11 @@ curl -fsSL https://raw.githubusercontent.com/Westopoli/claude-manager-mode/main/
 
 `Claude Code` · `Codex` · `TDD`
 
-### [Jarvis](https://github.com/Westopoli/jarvis) — voice interface for Claude Code sessions
+### [clarvis-mcp](https://github.com/Westopoli/clarvis-mcp) — voice interface for Claude Code sessions, over MCP
 
-Pipecat voice pipeline into tmux-hosted Claude Code sessions. Local Ollama model with automatic cloud failover, phone route with a caller allow-list, exposed over Tailscale. Spec-first: three specs built as manager-mode cascades, 46 test files.
+MCP server that lets Claude's own voice mode read and drive tmux-hosted Claude Code sessions, replacing Jarvis's voice pipeline. OAuth sign-in over a tunnel, persistent rate limits, a tab allow-list and tmux-mode-proof input. Built test-first: 1,822 tests against a fake Claude Code TUI, mutation-checked, CI on Linux and macOS.
 
-`Python` · `Pipecat` · `TDD`
+`Python` · `MCP` · `TDD`
 
 ### [Prosper](https://prosper-plan.fly.dev) _(private, freelance)_ — secure desktop database for an insurance agency
 
